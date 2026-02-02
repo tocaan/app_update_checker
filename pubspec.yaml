@@ -1,0 +1,22 @@
+name: app_update_checker
+description: A Flutter package for handling force and optional app updates with fully customizable UI.
+version: 1.0.0
+homepage: https://github.com/ahmedgamal/app_update_checker
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pub_semver: ^2.1.4
+  url_launcher: ^6.2.4
+  package_info_plus: ^5.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
